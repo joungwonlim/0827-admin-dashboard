@@ -1,0 +1,159 @@
+{
+  "metadata": {
+    "name": "Social Media Dashboard UI",
+    "source": "https://dribbble.com/shots/24176101--Exploration-UI-Elements-for-Social-Media-Dashboard",
+    "inspiration": "A modern, dark-themed social media analytics dashboard with vibrant accent colors and clear data visualizations.",
+    "version": "1.1.0"
+  },
+  "theme": {
+    "name": "DarkModern",
+    "colorPalette": {
+      "background": {
+        "default": "#161828",
+        "paper": "#202236",
+        "emphasis": "#2A2D45"
+      },
+      "primary": {
+        "main": "#6C5DD3",
+        "light": "#8B7EFF",
+        "dark": "#5A4EAF"
+      },
+      "secondary": {
+        "main": "#FF8E6C",
+        "gradient": "linear-gradient(to right, #FF8E6C, #E54A86)"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#A0AEC0",
+        "disabled": "#6B7280"
+      },
+      "border": {
+        "default": "#3A3C57",
+        "interactive": "#6C5DD3"
+      },
+      "success": {
+        "main": "#05C180"
+      },
+      "error": {
+        "main": "#E54A86"
+      },
+      "charts": {
+        "line": "#6C5DD3",
+        "bar": "#A0AEC0",
+        "donut": ["#6C5DD3", "#FF8E6C", "#05C180", "#A0AEC0"]
+      }
+    },
+    "typography": {
+      "fontFamily": "'Inter', sans-serif",
+      "headings": {
+        "h1": { "fontSize": "2.5rem", "fontWeight": 700 },
+        "h2": { "fontSize": "2rem", "fontWeight": 600 },
+        "h3": { "fontSize": "1.75rem", "fontWeight": 600 },
+        "h4": { "fontSize": "1.5rem", "fontWeight": 600 }
+      },
+      "body": {
+        "default": { "fontSize": "1rem", "fontWeight": 400 },
+        "large": { "fontSize": "1.125rem", "fontWeight": 400 },
+        "small": { "fontSize": "0.875rem", "fontWeight": 400 }
+      },
+      "caption": { "fontSize": "0.75rem", "fontWeight": 400 }
+    },
+    "spacing": {
+      "base": 8,
+      "units": [0, 4, 8, 12, 16, 24, 32, 48, 64]
+    },
+    "borderRadius": {
+      "small": "8px",
+      "medium": "12px",
+      "large": "16px",
+      "xlarge": "20px"
+    },
+    "shadows": {
+      "subtle": "0px 2px 4px rgba(0, 0, 0, 0.1)",
+      "medium": "0px 5px 15px rgba(0, 0, 0, 0.2)",
+      "focus": "0 0 0 2px #161828, 0 0 0 4px #6C5DD3"
+    },
+    "transitions": {
+      "duration": "300ms",
+      "timingFunction": "ease-in-out"
+    }
+  },
+  "layout": {
+    "style": "Dashboard",
+    "grid": { "columns": 12, "gap": "24px" },
+    "sidebar": { "width": "280px", "backgroundColor": "#202236" },
+    "header": { "height": "80px", "backgroundColor": "#202236", "borderBottom": "1px solid #3A3C57" },
+    "mainContent": { "padding": "24px" }
+  },
+  "components": {
+    "card": {
+      "backgroundColor": "#202236",
+      "borderRadius": "16px",
+      "padding": "24px",
+      "boxShadow": "none",
+      "border": "1px solid #3A3C57",
+      "states": {
+        "hover": {
+          "transform": "translateY(-4px)",
+          "boxShadow": "0px 5px 15px rgba(0, 0, 0, 0.1)"
+        }
+      }
+    },
+    "button": {
+      "base": {
+        "borderRadius": "12px",
+        "padding": "12px 24px",
+        "fontWeight": 500,
+        "transition": "all 300ms ease-in-out"
+      },
+      "primary": {
+        "backgroundColor": "#6C5DD3",
+        "color": "#FFFFFF",
+        "states": {
+          "hover": { "backgroundColor": "#8B7EFF" },
+          "focus": { "boxShadow": "0 0 0 2px #161828, 0 0 0 4px #6C5DD3" }
+        }
+      },
+      "secondary": {
+        "backgroundColor": "transparent",
+        "color": "#A0AEC0",
+        "border": "1px solid #3A3C57",
+        "states": {
+          "hover": { "backgroundColor": "#2A2D45", "color": "#FFFFFF" },
+          "focus": { "boxShadow": "0 0 0 2px #161828, 0 0 0 4px #3A3C57" }
+        }
+      }
+    },
+    "charts": {
+      "lineChart": {
+        "strokeWidth": 3,
+        "grid": { "stroke": "#3A3C57", "strokeDasharray": "4 4" },
+        "tooltip": { "backgroundColor": "#161828", "borderRadius": "8px", "border": "1px solid #3A3C57" }
+      },
+      "barChart": { "borderRadius": "8px" },
+      "donutChart": { "strokeWidth": 15 }
+    },
+    "table": {
+      "header": { "color": "#A0AEC0", "fontSize": "0.875rem", "borderBottom": "1px solid #3A3C57" },
+      "row": { "borderBottom": "1px solid #3A3C57", "states": { "hover": { "backgroundColor": "#2A2D45" } } },
+      "cell": { "padding": "16px" }
+    },
+    "avatar": { "size": "40px", "borderRadius": "50%" },
+    "datePicker": {
+      "backgroundColor": "#202236",
+      "borderRadius": "12px",
+      "border": "1px solid #3A3C57",
+      "color": "#FFFFFF",
+      "states": {
+        "hover": { "border": "1px solid #6C5DD3" }
+      }
+    }
+  },
+  "iconography": {
+    "style": "line",
+    "strokeWidth": 1.5,
+    "size": "24px",
+    "color": "#A0AEC0",
+    "icons": ["home", "analytics", "users", "messages", "settings", "search", "bell", "plus", "more-horizontal"]
+  }
+}
